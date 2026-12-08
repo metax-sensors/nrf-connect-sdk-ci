@@ -14,7 +14,7 @@ jobs:
 
 
     - name: Build
-      uses: embedd-actions/nrf-connect-sdk-ci@v3.4.2
+      uses: embedd-actions/nrf-connect-sdk-ci@v3.4.3
       with:
         board: <DK Board Name>
         build_dir: build
@@ -39,6 +39,7 @@ uses: embedd-actions/nrf-connect-sdk-ci@v3.0.2
 uses: embedd-actions/nrf-connect-sdk-ci@v3.4.0
 uses: embedd-actions/nrf-connect-sdk-ci@v3.4.1
 uses: embedd-actions/nrf-connect-sdk-ci@v3.4.2
+uses: embedd-actions/nrf-connect-sdk-ci@v3.4.3
 ```
 
 ## List of available tags
@@ -62,4 +63,5 @@ v3.0.2
 v3.4.0
 v3.4.1
 v3.4.2
+v3.4.3
 ```
